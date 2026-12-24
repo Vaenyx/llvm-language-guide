@@ -45,6 +45,7 @@ Functions are called using the `call` instruction.
 
 ```llvm
 define i32 @foo() {
+entry:
     %result = call i32 @add(i32 10, i32 20)
     ret i32 0
 }
@@ -58,6 +59,7 @@ Functions that do not return a value should use the special `void` return type. 
 
 ```llvm
 define void @foo() {
+entry:
     ret void
 }
 ```
@@ -104,6 +106,7 @@ exit:
 }
 
 define i32 @main() {
+entry:
     %result = call i32 (i32, ...) @sum(i32 10, i32 20, i32 30)
     ret i32 %result
 }
@@ -133,6 +136,7 @@ Functions can be referenced through pointers and called indirectly.
 
 ```llvm
 define i32 @execute(ptr %func) {
+entry:
     %result = call i32 %func(i32 10, i32 20)
     ret i32 %result
 }
