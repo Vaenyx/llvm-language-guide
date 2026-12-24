@@ -50,4 +50,4 @@ Block comments can also appear on a single line:
 
 ---
 
-**Next:** [Data Types](./types.md) | [functions](./functions.md)
+**Next:** [Data Types](./types.md) | [Functions](./functions.md)
