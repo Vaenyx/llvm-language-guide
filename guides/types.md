@@ -71,3 +71,7 @@ entry:
     ret i32 0
 }
 ```
+
+---
+
+**Next:** [Functions](./functions.md) | [Command-Line-Arguments](./command-line-arguments.md)
