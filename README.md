@@ -27,11 +27,11 @@ For a complete technical specification, refer to the official [LLVM Language Ref
 The following guides cover individual aspects of LLVM IR. Each topic links to a dedicated Markdown file containing explanations and examples.
 
 | Topic | Description | Guide |
-|---|---|---|
+| --- | --- | --- |
 | **Getting Started** | Compilation, linking and execution | [View](./guides/getting-started.md) |
 | **Variables & Values** | SSA values, constants, and variable storage. | [View](./guides/variables.md) |
 | **Comments** | Single line comments. | [View](./guides/comments.md) |
-| **Data Types** | Integers, floating-point types, pointers. | [View](./guides/types.md) |
+| **Data Types** | Integers and floating-point types. | [View](./guides/types.md) |
 | **Functions** | Function declarations, definitions, parameters, and return values. | [View](./guides/functions.md) |
 | **Command-Line-Arguments** | Access and process command line arguments. | [View](./guides/command-line-arguments.md) |
 | **Arithmetic Operations** | Integer and floating-point arithmetic instructions. | [View](./guides/arithmetic.md) |
@@ -47,7 +47,7 @@ The following guides cover individual aspects of LLVM IR. Each topic links to a 
 The following projects demonstrate LLVM IR through practical examples, starting with simple programs and gradually introducing more advanced concepts.
 
 | Project | Description | Project |
-|---|---|---|
+| --- | --- | --- |
 | **Hello World** | Print a simple message to the console using `puts`. | [Project](./examples/hello-world.ll) |
 | **Hello User** | Read a name from standard input and print a personalized greeting. | [Project](./examples/hello-user.ll) |
 | **Simple Calculator** | Perform basic arithmetic operations such as addition, subtraction, multiplication, and division. | [Project](./examples/calculator.ll) |
