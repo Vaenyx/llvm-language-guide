@@ -31,7 +31,7 @@ The following guides cover individual aspects of LLVM IR. Each topic links to a 
 | **Getting Started** | Compilation, linking and execution | [View](./guides/getting-started.md) |
 | **Variables & Values** | SSA values, constants, and variable storage. | [View](./guides/variables.md) |
 | **Comments** | Single line comments. | [View](./guides/comments.md) |
-| **Data Types** | Integers, floating-point types, pointers, arrays, and structures. | [View](./guides/types.md) |
+| **Data Types** | Integers, floating-point types, pointers. | [View](./guides/types.md) |
 | **Functions** | Function declarations, definitions, parameters, and return values. | [View](./guides/functions.md) |
 | **Command-Line-Arguments** | Access and process command line arguments. | [View](./guides/command-line-arguments.md) |
 | **Arithmetic Operations** | Integer and floating-point arithmetic instructions. | [View](./guides/arithmetic.md) |
